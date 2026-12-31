@@ -227,6 +227,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [context-memory](./plugins/context-memory)
 - [desktop-app-dev](./plugins/desktop-app-dev)
 - [enterprise-integrator-architect](./plugins/enterprise-integrator-architect)
+- [finestructure](./plugins/finestructure) - Create and manage AI agent teams on Fine Structure, and build, publish and operate the web apps they work on.
 - [flutter-mobile-app-dev](./plugins/flutter-mobile-app-dev)
 - [frontend-developer](./plugins/frontend-developer)
 - [ios-app-dev-skills](https://github.com/JasonColapietro/ios-app-dev-skills)

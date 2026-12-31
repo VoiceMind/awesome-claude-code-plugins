@@ -2316,6 +2316,24 @@
         "tokens",
         "audit"
       ]
+    },
+    {
+      "name": "finestructure",
+      "source": "./plugins/finestructure",
+      "description": "Create and manage AI agent teams on Fine Structure, and build, publish and operate the web apps they work on.",
+      "version": "0.2.0",
+      "author": {
+        "name": "Fine Structure",
+        "url": "https://github.com/finestructure-ai"
+      },
+      "category": "Development Engineering",
+      "homepage": "https://github.com/ccplugins/awesome-claude-code-plugins/tree/main/plugins/finestructure",
+      "keywords": [
+        "agents",
+        "mcp",
+        "apps",
+        "deploy"
+      ]
     }
   ]
 }
